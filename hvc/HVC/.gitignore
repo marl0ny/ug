@@ -1,0 +1,14 @@
+/.*
+/MOSS
+ROHSA
+*.zip
+*.png
+*.jpg
+*.exe
+*.txt
+*.dat
+*.out
+*.pdf
+__pycache__
+*.fits
+!.gitignore

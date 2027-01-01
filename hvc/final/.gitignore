@@ -8,7 +8,6 @@ ROHSA
 *.txt
 *.dat
 *.out
-*.pdf
 __pycache__
 *.fits
 !.gitignore
